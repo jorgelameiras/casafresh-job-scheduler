@@ -1,10 +1,10 @@
-# CasaFresh Job Scheduler
+# DayOff Job Scheduler
 
-Internal job scheduling tool for CasaFresh — manages cleaning and AC maintenance appointments across client properties.
+Internal job scheduling tool for DayOff — manages cleaning and AC maintenance appointments across client properties.
 
 ## What It Does
 
-Helps CasaFresh schedule, track, and manage service jobs for vacation home clients.
+Helps DayOff schedule, track, and manage service jobs for vacation home clients.
 
 ## Features
 
@@ -30,4 +30,4 @@ npx serve src
 
 ## Business Context
 
-CasaFresh serves Airbnb/VRBO vacation home owners in Florida. This tool helps coordinate cleaning turnovers between guest checkouts and check-ins, and tracks AC maintenance schedules.
+DayOff serves Airbnb/VRBO vacation home owners in Florida. This tool helps coordinate cleaning turnovers between guest checkouts and check-ins, and tracks AC maintenance schedules.
